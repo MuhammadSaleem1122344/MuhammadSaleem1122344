@@ -115,9 +115,36 @@ I am **Muhammad Saleem** — a **Software Engineer**, **Full Stack Developer**, 
 > Tracked automatically via **GitHub Actions** (`.github/workflows/daily-metrics.yml`) — updating daily profile visitors, today's commits/contributions, 7-day coding output, active days, and coding streaks.
 
 <!--START_SECTION:daily-stats-->
-### 📅 Daily Work & Profile Visitor Report *(Initializing via GitHub Actions...)*
+### 📅 Daily Work & Profile Visitor Report *(Auto-Updated: `2026-12-14 12:29 PKT`)*
 
-The automated daily tracker will populate this section with live **Profile Visitors (Total & Today)**, **Today's Contributions**, **7-Day Activity Bars**, and **Streak Analytics** on the first GitHub Actions run.
+| Metric | Value | Details |
+| :--- | :---: | :--- |
+| 👁️ **Profile Visitors (Total / Today)** | **`3`** / **`+0`** | 7-day avg: `0.0` views/day |
+| ⚡ **Today's Contributions** | **`4`** | Commits, PRs, Issues & Repos today (`2026-12-14`) |
+| 🗓️ **Last 7 Days / Last 30 Days** | **`5`** / **`11`** | Active on **`6/30`** days this month |
+| 🏆 **Yearly Contributions (365d)** | **`88`** | Active **`49`** days • Avg **`1.8`**/active day |
+| 🔥 **Coding Streak (Current / Best)** | **`2d`** / **`5d`** | Commits: `47` • PRs: `0` • Repos: `81` |
+
+#### 📆 Last 7 Days — Daily Work Activity
+
+```text
+Tue Dec 08  ░░░░░░░░░░░░░░░░░░░░  0 contributions
+Wed Dec 09  ░░░░░░░░░░░░░░░░░░░░  0 contributions
+Thu Dec 10  ░░░░░░░░░░░░░░░░░░░░  0 contributions
+Fri Dec 11  ░░░░░░░░░░░░░░░░░░░░  0 contributions
+Sat Dec 12  ░░░░░░░░░░░░░░░░░░░░  0 contributions
+Sun Dec 13  █████░░░░░░░░░░░░░░░  1 contributions
+Mon Dec 14  ████████████████████  4 contributions
+```
+
+<details>
+<summary>📈 Daily Profile Visitor Snapshot Log (Last 7 Days)</summary>
+
+| Date | Total Views | Daily Change |
+| :--- | :---: | :---: |
+| `2026-12-14` | `3` | `+0` |
+
+</details>
 <!--END_SECTION:daily-stats-->
 
 ---
